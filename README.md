@@ -6,9 +6,9 @@ I build REST APIs and integrate AI into web applications and developer tools. On
 
 [LinkedIn](https://www.linkedin.com/in/aakashsaha-ks/) · Open to backend engineering roles
 
-## Selected projects
+## Engineering case studies
 
-### Downbot
+### [Downbot](https://github.com/thecodewithaakash/downbot)
 
 A chat application that streams responses while keeping conversation history private to each user.
 
@@ -16,7 +16,7 @@ A chat application that streams responses while keeping conversation history pri
 - Streamed Groq responses through LangChain and Server-Sent Events. The client keeps partial replies separate from completed messages.
 - Ran 19 frontend tests covering stream parsing, session refresh, and chat rendering.
 
-### AI Coding Assistant CLI
+### [AI Coding Assistant CLI](https://github.com/thecodewithaakash/ai-coding-assistant-cli)
 
 A terminal assistant that can inspect local files and propose edits. Users approve each write before it runs.
 
