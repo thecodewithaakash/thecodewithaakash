@@ -1,10 +1,10 @@
 # Aakash Saha
 
-**Backend Engineer Â· TypeScript, Node.js, Express, MongoDB, Redis**
+**Backend Engineer · TypeScript, Node.js, Express, MongoDB, Redis**
 
 I build REST APIs and integrate AI into web applications and developer tools. On a fintech application, I reduced MongoDB query response time by **25%** by indexing frequently accessed data.
 
-[LinkedIn](https://www.linkedin.com/in/aakashsaha-ks/) Â· Open to backend engineering roles
+[LinkedIn](https://www.linkedin.com/in/aakashsaha-ks/) · Open to backend engineering roles
 
 ## Selected work
 
@@ -25,8 +25,8 @@ A terminal assistant that can inspect local files and propose edits. Users appro
 - Routed requests across five file tools with LangGraph and validated tool inputs with Zod.
 - Streamed NVIDIA Nemotron responses through an OpenAI-compatible API across multiple turns.
 
-### [Open Agent](https://github.com/thecodewithaakash/open-agent) Â· Open-source contribution
+### [Open Agent](https://github.com/thecodewithaakash/open-agent) · Open-source contribution
 
 I added a TypeScript tool that looks up sunrise, sunset and daylight duration using Open-Meteo. It preserves local times and checks location matches to avoid returning results for the wrong city. I added 18 tests covering lookups, timeouts and incomplete forecasts.
 
-[Merged pull request #315](https://github.com/ankurdotio/open-agent/pull/315) Â· [Review the implementation and tests](https://github.com/ankurdotio/open-agent/pull/315/files)
+[Merged pull request #315](https://github.com/ankurdotio/open-agent/pull/315) · [Review the implementation and tests](https://github.com/ankurdotio/open-agent/pull/315/files)
