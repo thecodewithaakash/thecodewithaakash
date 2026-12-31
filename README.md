@@ -14,7 +14,8 @@ A chat application that streams responses while keeping conversation history pri
 
 - Built three Express endpoints with ownership checks for conversation reads, JWT refresh token rotation, and MongoDB indexes for ordered message retrieval.
 - Streamed model responses through LangChain and Server-Sent Events. The client keeps partial replies separate from completed messages.
-- Ran 19 frontend tests covering stream parsing, session refresh, and chat rendering.
+- Added [7 API contract tests](https://github.com/thecodewithaakash/downbot/blob/main/backend/test/auth.contract.test.js) with Zod and Supertest to verify response schemas, status codes and cookie settings across 5 authentication endpoints.
+- **All 41 tests passed** (22 backend, including the 7 contract tests, and 19 frontend).
 
 ### [AI Coding Assistant CLI](https://github.com/thecodewithaakash/ai-coding-assistant-cli)
 
