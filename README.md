@@ -1,32 +1,55 @@
 # Aakash Saha
 
-**Backend Engineer · TypeScript, Node.js, Express, MongoDB, Redis**
+**Backend Engineer**
 
-I build REST APIs and integrate AI into web applications and developer tools. On a fintech application, I reduced MongoDB query response time by **25%** by indexing frequently accessed data.
+Delhi, India · [LinkedIn](https://www.linkedin.com/in/aakashsaha-ks/) · [GitHub](https://github.com/thecodewithaakash)
 
-[LinkedIn](https://www.linkedin.com/in/aakashsaha-ks/) · Open to backend engineering roles
+## Professional Summary
 
-## Selected work
+Backend engineer with 18 months of freelance full-stack experience in fintech. Built REST APIs with Node.js and Express.js, optimized MongoDB queries, and integrated AI into chat applications and developer tools.
 
-### [Downbot](https://github.com/thecodewithaakash/downbot)
+## Technical Skills
 
-A chat application that streams responses while keeping conversation history private to each user.
+- **Backend** — TypeScript, JavaScript, Node.js, Express.js, HTTP, REST API design, Server-Sent Events (SSE)
+- **Data and security** — MongoDB, Mongoose, indexing, query optimization, JWT authentication, authorization
+- **Testing** — Unit tests, integration tests, API contract testing, Supertest, Vitest, Playwright, Node.js test runner
+- **Delivery** — Git, GitHub Actions, CI/CD pipelines, Docker, AWS, Redis, BullMQ
+- **Applied AI integrations** — LangChain, LangGraph, tool calling, Zod, OpenAI-compatible APIs, MCP
 
-- Built three Express endpoints with ownership checks for conversation reads, JWT refresh token rotation, and MongoDB indexes for ordered message retrieval.
-- Added [Redis caching and a BullMQ message queue](https://github.com/thecodewithaakash/downbot/blob/main/backend/src/services/conversationCache.js) for per-user conversation lists. New chats invalidate the cached list and trigger a background refresh. Failed jobs retry with exponential backoff.
-- Streamed model responses through LangChain and Server-Sent Events. The client keeps partial replies separate from completed messages.
-- Added [7 API contract tests](https://github.com/thecodewithaakash/downbot/blob/main/backend/test/auth.contract.test.js) with Zod and Supertest to verify response schemas, status codes and cookie settings across 5 authentication endpoints.
-- **45/45 tests passed** (26 backend and 19 frontend). The backend suite includes [4 cache and queue tests](https://github.com/thecodewithaakash/downbot/blob/main/backend/test/conversationCache.test.js) covering user isolation, retries, stale reads and operation without Redis.
+## Professional Experience
 
-### [AI Coding Assistant CLI](https://github.com/thecodewithaakash/ai-coding-assistant-cli)
+### Full Stack Engineer (Freelance)
 
-A terminal assistant that can inspect local files and propose edits. Users approve each write before it runs.
+Financial services project through Poojitha KM · Remote · Sep 2024 – Mar 2026
 
-- Routed requests across five file tools with LangGraph and validated tool inputs with Zod.
-- Streamed NVIDIA Nemotron responses through an OpenAI-compatible API across multiple turns.
+- Indexed frequently accessed MongoDB data, reducing query response time by 25%.
+- Automated CI/CD pipelines with GitHub Actions, shortening deployment cycles by 20%.
+- Reduced application load time by 20% through code splitting, lazy loading, and caching.
+- Implemented end-to-end tests for the fintech application using Playwright.
+- Led code and design reviews and maintained technical documentation for the engineering team.
 
-### [Open Agent](https://github.com/thecodewithaakash/open-agent) · Open-source contribution
+## Projects
 
-I added a TypeScript tool that looks up sunrise, sunset and daylight duration using Open-Meteo. It preserves local times and checks location matches to avoid returning results for the wrong city. I added 18 tests covering lookups, timeouts and incomplete forecasts.
+### [Downbot](https://github.com/thecodewithaakash/downbot) · Streaming Chat API
 
-[Merged pull request #315](https://github.com/ankurdotio/open-agent/pull/315) · [Review the implementation and tests](https://github.com/ankurdotio/open-agent/pull/315/files)
+- Built three Express.js endpoints with owner-only chat history, JWT refresh token rotation and login rate limiting. Indexed MongoDB messages by conversation and creation time.
+- Cached each user’s conversation list in Redis for 60 seconds. Used a [BullMQ message queue](https://github.com/thecodewithaakash/downbot/blob/main/backend/src/services/conversationCache.js) to refresh lists after new chats and retry failed jobs with exponential backoff.
+- Streamed LangChain responses over SSE. Wrote [7 API contract tests](https://github.com/thecodewithaakash/downbot/blob/main/backend/test/auth.contract.test.js) with Zod and Supertest across five authentication endpoints. **All [26 backend](https://github.com/thecodewithaakash/downbot/tree/main/backend/test) and 19 frontend tests passed.**
+
+### [AI Coding Assistant CLI](https://github.com/thecodewithaakash/ai-coding-assistant-cli) · Node.js and LangGraph
+
+- Routed requests across five file tools, validated inputs with Zod, and required approval before writing files. Streamed NVIDIA Nemotron responses through an OpenAI-compatible API.
+- All four workspace tests passed, covering path restrictions, file operations, and input validation.
+
+## Open Source Achievements
+
+### Open Agent · TypeScript Contributor
+
+[GitHub fork](https://github.com/thecodewithaakash/open-agent) · [Merged PR #315](https://github.com/ankurdotio/open-agent/pull/315)
+
+- Contributed a TypeScript tool that combines two third-party APIs from Open-Meteo to report sunrise, sunset, and daylight duration in local time. Verified regional matches to avoid returning results for the wrong city.
+- Added 18 unit tests covering location matching, timeouts, and incomplete forecasts. All 347 server tests passed before the maintainers merged the change.
+
+## Education
+
+**Bachelor of Computer Applications** · Chandigarh University · Expected Jul 2027 · GPA 8.5/10
